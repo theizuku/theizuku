@@ -1,25 +1,26 @@
 <div align="center">
 
-[![Zzz](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Izuku&fontAlignY=30&fontSize=90&desc=Manga%20Manhwa%20𝖤𝗇𝗍𝗁𝗎𝗌𝗂𝖺𝗌𝗍%20|%20𝖥𝗎𝗅𝗅%20Copy%20Paster%20|%20Private%20𝖲𝗈𝗎𝗋𝖼𝖾%20𝖢𝗋𝖾𝖺𝗍𝗈𝗋&descSize=23)](https://github.com/theizuku)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Priyansh&fontAlign=50&fontAlignY=40&color=0:0f0c29,50:302b63,100:24243e&fontColor=ffffff&animation=fadeIn&fontSize=60" width="100%"/>
 
-# ɪᴢᴜᴋᴜ  
-<p align="center">
-    <b>ᴘʀᴏғɪʟᴇ ᴠɪsɪᴛᴏʀs</b><br>
- -->    <img align="middle" src="https://profile-counter.glitch.me/Theizuku/count.svg" />
+<h1>Hey there 👋 I'm Izuku</h1>
+<h3>Not A Developer • Vibe Coder (Private Source Enthusiast) • Building Cool Stuff</h3>
+
+<p>
+  <a href="https://github.com/almostpriyansh">
+    <img src="https://img.shields.io/github/followers/theizuku?label=Followers&style=for-the-badge&color=8b5cf6&logo=github" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=theizuku&style=for-the-badge&color=7c3aed" />
 </p>
 
-<h1>ʜɪ ! ɪᴛ's ᴍᴇ 'ɪᴢᴜᴋᴜ' (ʀɪᴛɪᴋ) <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28"></h1>
+</div>
 
-<p align="center">
-  <a href="https://t.me/ChadBeing"><img src="https://telegra.ph/file/143a59f0d29b568d1e612-34e5c76368e30e496e.jpg"></a>
-    </p>
-<p align="center">
+---
 
-</p>
+## ✨ About Me
 
-<h3>
-    
-<h1>ɢɪᴛʜᴜʙ ᴀɴᴀʟʏᴛɪᴄs <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="22"></h1>
-  
-
-[<img src="https://github-readme-stats.vercel.app/api?username=theizuku&count_private=true&show_icons=true&theme=chartreuse-dark&custom_title=What%27s+the+craic?&include_all_commits=true&hide_border=true&bg_color=000000" width="49%">](https://github.com/Theizuku) [<img src="https://github-readme-streak-stats.herokuapp.com/?user=TheIzuku&theme=chartreuse-dark&hide_border=True&bg_color=000000" width="49%">](https://github.com/TheIzuku)
+```yaml
+Name: Ritik
+Focus: Nothing Just  Creating Something Cooll 
+Learning: AI • Backend • System Design • Tg Bots • Websites
+Location: India 🇮🇳
+Motto: Build. Break. Learn. Repeat.
