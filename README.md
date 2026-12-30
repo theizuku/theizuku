@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Priyansh&fontAlign=50&fontAlignY=40&color=0:0f0c29,50:302b63,100:24243e&fontColor=ffffff&animation=fadeIn&fontSize=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Izuku&fontAlign=50&fontAlignY=40&color=0:0f0c29,50:302b63,100:24243e&fontColor=ffffff&animation=fadeIn&fontSize=60" width="100%"/>
 
 <h1>Hey there 👋 I'm Izuku</h1>
 <h3>Not A Developer • Vibe Coder (Private Source Enthusiast) • Building Cool Stuff</h3>
